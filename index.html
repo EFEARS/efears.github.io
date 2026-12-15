@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ArslanSpark Games & Apps — Oyunlar ve mobil uygulamalar.">
+<title>ArslanSpark Games & Apps</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    background: #0b0d12;
+    color: #f5f5f7;
+}
+header {
+    padding: 24px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 1px solid #252832;
+}
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+.logo span {
+    color: #a5e85d;
+}
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+nav a {
+    color: #c4c7d0;
+    text-decoration: none;
+    font-size: 14px;
+}
+.hero {
+    padding: 110px 24px;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at top, #233b27, #0b0d12 70%
+    );
+}
+.eyebrow {
+    color: #a5e85d;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+h1 {
+    font-size: clamp(42px, 7vw, 80px);
+    letter-spacing: -2px;
+    margin: 24px 0;
+}
+p {
+    color: #b8bcc7;
+    line-height: 1.8;
+}
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 32px;
+    font-size: 18px;
+}
+.button {
+    display: inline-block;
+    background: #a5e85d;
+    color: #10170b;
+    text-decoration: none;
+    padding: 15px 26px;
+    border-radius: 14px;
+    font-weight: 700;
+}
+.button:hover {
+    background: #c0f58c;
+}
+a:focus-visible {
+    outline: 3px solid #a5e85d;
+    outline-offset: 5px;
+}
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 55px 24px;
+}
+h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+}
+.games {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 300px), 1fr)
+    );
+    gap: 24px;
+}
+.card {
+    padding: 32px;
+    border: 1px solid #30343e;
+    background: #151820;
+    border-radius: 26px;
+}
+.game-icon {
+    width: 100px;
+    height: 100px;
+    display: grid;
+    place-items: center;
+    font-size: 48px;
+    background: #28442c;
+    border-radius: 24px;
+    margin-bottom: 25px;
+}
+.status {
+    font-size: 12px;
+    color: #a5e85d;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.card h3 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0;
+}
+.features span {
+    background: #242a34;
+    color: #d7dae2;
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+.store {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 12px;
+    background: #f5f5f7;
+    color: #111;
+    text-decoration: none;
+    font-weight: 700;
+}
+footer {
+    border-top: 1px solid #252832;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 14px;
+}
+footer a {
+    color: #a5e85d;
+    text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Arslan<span>Spark</span></div>
+    <nav aria-label="Ana menü">
+        <a href="#home">Ana Sayfa</a>
+        <a href="#games">Oyunlar</a>
+        <a href="#about">Hakkımızda</a>
+        <a href="#privacy">Gizlilik</a>
+    </nav>
+</header>
+
+<main>
+    <div class="hero" id="home">
+        <div class="eyebrow">ARSLANSPARK GAMES & APPS</div>
+        <h1>Küçük fikirler.<br>Büyük deneyimler.</h1>
+        <p>
+            Eğlenceli oyunlar, yaratıcı fikirler ve
+            günlük hayatı kolaylaştıran mobil uygulamalar.
+        </p>
+        <a class="button" href="#games">Oyunları Keşfet</a>
+    </div>
+
+    <section id="games">
+        <div class="eyebrow">KOLEKSİYON</div>
+        <h2>Oyunlar ve Uygulamalar</h2>
+
+        <div class="games">
+            <article class="card">
+                <div class="game-icon" aria-hidden="true">🌻</div>
+                <div class="status">APP STORE'DA YAYINDA</div>
+                <h3>Bahçe Birleştir</h3>
+                <p>
+                    Bitkileri birleştir, bahçeni büyüt,
+                    7 farklı oyun modunu keşfet ve
+                    kendi rekorunu kır!
+                </p>
+
+                <div class="features">
+                    <span>7 Oyun Modu</span>
+                    <span>Game Center</span>
+                    <span>Bulmaca</span>
+                    <span>Strateji</span>
+                    <span>Ücretsiz</span>
+                </div>
+
+                <a class="store"
+                   href="https://apps.apple.com/tr/app/bahce-birlestir/id6838859048">
+                    App Store'dan İndir
+                </a>
+            </article>
+
+            <article class="card">
+                <div class="game-icon" aria-hidden="true">✦</div>
+                <div class="status">GELECEK PROJELER</div>
+                <h3>Yeni Deneyimler</h3>
+                <p>
+                    Yeni oyunlar ve mobil uygulamalar
+                    yayınlandıkça burada yer alacak.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="eyebrow">BİZ KİMİZ?</div>
+        <h2>ArslanSpark</h2>
+        <p>
+            ArslanSpark Games & Apps, yaratıcı oyunlar
+            ve kullanışlı mobil uygulamalar geliştirmeyi
+            hedefleyen bir yazılım markasıdır.
+            Amacımız sade, eğlenceli ve kullanıcı dostu
+            dijital deneyimler oluşturmaktır.
+        </p>
+    </section>
+</main>
+
+<footer id="privacy">
+    <strong>ArslanSpark Games & Apps</strong>
+    <p>
+        <a href="https://sites.google.com/view/bahcebirlestir-privacy/ana-sayfa">
+            Gizlilik Politikası ve Destek
+        </a>
+    </p>
+    <p>© 2026 ArslanSpark. Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
